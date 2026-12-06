@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Agentic AI for Cybersecurity: robustness experiments (code and data)"
+authors:
+  - family-names: Selmi
+    given-names: Mouna
+    affiliation: "RIADI Laboratory, National School of Computer Sciences, University of Manouba, Tunisia"
+  - family-names: Rjaibi
+    given-names: Neila
+    affiliation: "LARODEC Laboratory, ISG Tunis, University of Jendouba, Tunisia"
+  - family-names: Farah
+    given-names: Imed Riadh
+    affiliation: "RIADI Laboratory, National School of Computer Sciences, University of Manouba, Tunisia"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Agentic AI for Cybersecurity: A Survey and Experimental Study of Autonomy and Adversarial Robustness"
+  authors:
+    - family-names: Selmi
+      given-names: Mouna
+    - family-names: Rjaibi
+      given-names: Neila
+    - family-names: Farah
+      given-names: Imed Riadh
+  journal: "Computer Science Review (under review)"
+  year: 2026

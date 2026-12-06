@@ -1,0 +1,14 @@
+# Tested versions (Python 3.13)
+nasim==0.12.0
+gymnasium==1.4.0
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+matplotlib==3.11.2
+networkx==3.7
+# CybORG CAGE-2 (H7 only)
+gym==0.26.2
+paramiko==5.1.0
+PyYAML==6.0.3
+prettytable==3.19.0
+docutils==0.23.1
